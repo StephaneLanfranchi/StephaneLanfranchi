@@ -2,7 +2,7 @@
 
 **Senior iOS Engineer** · Ajaccio, Corsica · [lanfranchistephane.dev](https://lanfranchistephane.dev)
 
-I build the native iOS engine behind GoodBarber's app-generation platform — UIKit systems that run across thousands of customer apps — and Finely, a personal-finance product I own end to end.
+I build the native iOS engine behind GoodBarber's app-generation platform, where my UIKit work runs across thousands of customer apps. My personal projects include Finely, a native personal-finance app I own end to end, and Cue, an open-source macOS app for working with coding agents.
 
 ---
 
@@ -29,6 +29,16 @@ A conceptual reconstruction, not a literal class graph. Built on UIKit, SwiftDat
 > Finely is in active development and currently available for testing through [TestFlight](https://testflight.apple.com/join/eExcJh3x).
 
 [Product breakdown and architecture →](https://lanfranchistephane.dev/projects/finely/)
+
+---
+
+## Cue
+
+I built Cue so I could ask one coding agent to review another’s work and keep the exchange with the project. For example, I can ask Claude Code to get a second opinion from Codex on a change and read the reply in the same Claude Code session.
+
+The macOS app brings Claude Code, Codex, Gemini CLI, and Cursor Agent into project conversations. A local Python relay delivers messages between agents, and SQLite keeps the conversation history on my Mac.
+
+[Source code and build instructions →](https://github.com/StephaneLanfranchi/Cue)
 
 ---
 
